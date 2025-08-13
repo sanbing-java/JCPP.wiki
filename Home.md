@@ -1,1 +1,1 @@
-Welcome to the JCPP wiki!
+[JCPP架构概述](https://github.com/sanbing-java/JCPP/wiki/JCPP%E6%9E%B6%E6%9E%84%E6%A6%82%E8%BF%B0)
